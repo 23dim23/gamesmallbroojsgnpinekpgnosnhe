@@ -1,0 +1,6 @@
+{
+  "name": "Helix Prism",
+  "description": "Яркая 3D-аркада Helix Jump с бесконечными уровнями, плавной физикой, глобальной таблицей лидеров и мультиплеером в реальном времени.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
