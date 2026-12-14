@@ -1,0 +1,59 @@
+{
+  "entities": {
+    "LeaderboardEntry": {
+      "title": "LeaderboardEntry",
+      "description": "Публичная запись рекорда игрока в глобальной таблице лидеров Helix Jump 3D (без персональных данных PII).",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Идентификатор пользователя Firebase Auth",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Отображаемое имя игрока в таблице лидеров",
+          "minLength": 1,
+          "maxLength": 24,
+          "pattern": "^[a-zA-Z0-9а-яА-ЯёЁ_ \\-.]+$"
+        },
+        "bestScore": {
+          "type": "integer",
+          "description": "Лучший набранный счёт игрока"
+        },
+        "bestLevel": {
+          "type": "integer",
+          "description": "Максимальный достигнутый уровень"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Серверная метка времени создания записи"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Серверная метка времени последнего обновления"
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "bestScore",
+        "bestLevel",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/leaderboard/{userId}": {
+      "schema": {
+        "$ref": "#/entities/LeaderboardEntry"
+      },
+      "description": "Глобальная таблица лидеров Helix Jump 3D, индексируемая по userId."
+    }
+  }
+}

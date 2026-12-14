@@ -1,0 +1,6 @@
+{
+  "name": "Helix Jump 3D",
+  "description": "Полноценный 3D-клон гиперказуальной игры Helix Jump на Three.js и Web Audio API в одном файле.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
